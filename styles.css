@@ -1,0 +1,118 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(
+  to right,
+  black,
+  blue,
+  black
+  );
+  background-size:600% 600%;
+  animation: gradientShiftBG 10s ease infinite;  
+}
+
+@keyframes gradientShiftBG{
+  0% {background-position: 0%, 50%;}
+  50% {background-position: 100%, 50%;}
+  100% {background-position: 0%, 50%;}
+}
+
+
+.title{
+    margin-left: 85px;
+    margin-top: 0px;
+}
+
+
+.input {
+    background-color: azure;
+    color: rgb(0, 0, 0);
+    padding: 1em;
+    border-radius: 10px;
+    margin-left: 850px;
+    margin-top: 550px;
+    width: 500px;
+    outline: none;
+    font-family: 'Trebuchet MS'; 
+
+}
+#websiteHeader{
+  outline: 2px solid blue;
+  width:100%;
+  display: flex;
+  height: 90px;
+  background: linear-gradient(
+  to right,
+  rgb(31,31,31),
+  black,
+  rgb(31,31,31)
+  );
+  background-size:600% 600%;
+  animation: gradientShiftH 10s ease infinite;  }
+
+@keyframes gradientShiftH{
+  0% {background-position: 0%, 50%;}
+  50% {background-position: 100%, 50%;}
+  100% {background-position: 0%, 50%;}
+}
+
+
+#websiteHeader img{
+  object-fit:contain;
+  flex-shrink:0;
+  height:100%;
+  color:white;
+
+}
+#websiteHeader #title{
+  flex: 1;
+  min-width: 0;
+
+}
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    background-color: rgb(188, 192, 192);
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.sidebar a {
+    padding: 8px 8px 8px 32px;
+    font-size: 30px;
+    color:black;
+    display:block;
+    transition: 0.8s;
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 0;
+    right: 5px;
+    font-size: 36px;
+    margin-left: 50px;
+    color:red
+}
+
+
+#openbtn{
+    font-size:20px;
+    cursor:help;
+    background-color: black;
+    color:antiquewhite;
+    padding:10px 15px;
+    margin-top: 15px;
+    transition: 0.5s;
+
+}
+
+#openbtn:hover {
+    background-color: gray;
+}
+
+.box{
+
+    background-color: black;
+
+}
